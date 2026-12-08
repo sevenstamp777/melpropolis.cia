@@ -17,7 +17,7 @@ export default function SobrePage() {
                 Sobre Nós
               </h1>
               <p className="text-[var(--muted)] max-w-2xl mx-auto leading-relaxed">
-                Na Mel, Própolis & Cia, fundada em 2023 por entusiastas da apicultura, selecionamos produtos apícolas de entreposto parceiro, com origem rastreada e inspecionada, para levar até você os benefícios puros dos produtos das abelhas.
+                Na Mel, Própolis & Cia, fundada em 2023 por entusiastas da apicultura, selecionamos produtos apícolas do entreposto parceiro IRAÊ MEL, SIF 5250, com origem rastreada e inspecionada, para levar até você os benefícios puros dos produtos das abelhas.
               </p>
             </div>
 

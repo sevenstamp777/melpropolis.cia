@@ -24,6 +24,9 @@ export default function Header() {
             <Link href="/#produtos" className="text-[var(--muted)] hover:text-[var(--fg)] transition-colors text-sm font-medium">
               Produtos
             </Link>
+            <Link href="/empresas" className="text-[var(--muted)] hover:text-[var(--fg)] transition-colors text-sm font-medium">
+              Para empresas
+            </Link>
             <Link href="/sobre" className="text-[var(--muted)] hover:text-[var(--fg)] transition-colors text-sm font-medium">
               Sobre
             </Link>
@@ -73,6 +76,9 @@ export default function Header() {
           </Link>
           <Link href="/#produtos" onClick={close} className="px-3 py-2 text-[var(--muted)] hover:text-[var(--fg)] hover:bg-[var(--border)] rounded-lg text-sm font-medium transition-colors">
             Produtos
+          </Link>
+          <Link href="/empresas" onClick={close} className="px-3 py-2 text-[var(--muted)] hover:text-[var(--fg)] hover:bg-[var(--border)] rounded-lg text-sm font-medium transition-colors">
+            Para empresas
           </Link>
           <Link href="/sobre" onClick={close} className="px-3 py-2 text-[var(--muted)] hover:text-[var(--fg)] hover:bg-[var(--border)] rounded-lg text-sm font-medium transition-colors">
             Sobre

@@ -88,6 +88,58 @@ export default function Home({ products }) {
         </div>
       </section>
 
+      {/* Proof of Origin */}
+      <section className="py-16 border-b border-[var(--border)]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-[var(--fg)] mb-4">
+              Mel puro, com origem comprovada
+            </h2>
+            <p className="text-[var(--muted)] leading-relaxed">
+              Nosso mel vem do entreposto <strong className="text-[var(--fg)]">IRAÊ MEL, SIF 5250</strong>, com
+              laudo por lote e origem rastreada. Cada lote tem análise e procedência documentada —
+              o que está no rótulo é o que está no pote.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10">
+            {[
+              { icon: '✅', title: 'SIF 5250', desc: 'Entreposto inspecionado pelo MAPA' },
+              { icon: '📋', title: 'Laudo por lote', desc: 'Análise e procedência documentada de cada lote' },
+              { icon: '🔍', title: 'Origem rastreada', desc: 'Do entreposto ao pote, com rastreabilidade' },
+            ].map((item, idx) => (
+              <div key={idx} className="p-6 rounded-2xl bg-[var(--card)] border border-[var(--border)] text-center">
+                <div className="text-3xl mb-3">{item.icon}</div>
+                <h3 className="font-display font-semibold text-lg text-[var(--fg)] mb-1">{item.title}</h3>
+                <p className="text-sm text-[var(--muted)]">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-center text-sm text-[var(--muted)] max-w-2xl mx-auto mb-8">
+            Referência de preço do mel a granel (FIPMEL, 08/12/2026): São Paulo R$ 16,80/kg ·
+            média Brasil (silvestre) R$ 18,14/kg. São valores de referência do mercado,
+            não os preços de varejo desta loja.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="https://loja.mel.com.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 bg-[var(--honey)] hover:bg-[var(--amber)] text-[var(--bg)] font-semibold rounded-lg transition-all hover:shadow-lg hover:shadow-[var(--honey)]/30 text-center"
+            >
+              Comprar na Loja do Mel
+            </a>
+            <a
+              href="https://mel.com.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 bg-[var(--card)] hover:bg-[var(--border)] text-[var(--fg)] font-semibold rounded-lg transition-all border border-[var(--border)] text-center"
+            >
+              Conheça o mel.com.br
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Products Section */}
       <section id="produtos" className="py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">

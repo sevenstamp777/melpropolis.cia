@@ -182,6 +182,7 @@ products-site/
 | `/` | `pages/index.js` | Homepage com hero + produtos em destaque | ✅ Produtos |
 | `/produtos` | `pages/produtos/index.js` | Catálogo completo categorizado | ✅ Produtos |
 | `/sobre` | `pages/sobre.js` | Institucional (história, missão, valores) | ❌ |
+| `/empresas` | `pages/empresas.js` | Para empresas (B2B): atacado, dropshipping e marca própria, com captura de lead pelo WhatsApp | ❌ |
 | `/contato` | `pages/contato.js` | Contato + formulário + FAQ | ❌ |
 | `/captura` | `pages/captura.js` | Lead magnet (e-book gratuito) | ❌ |
 | `/quiz` | `pages/quiz.js` | Quiz 4 perguntas + resultado + captura | ❌ |
@@ -205,6 +206,8 @@ products-site/
 | `propolis-verdes` | Própolis Verde 30% | Própolis | R$ 89,90 | R$ 119,90 |
 | `mel-puro-silvestre` | Mel Puro Silvestre | Mel | R$ 64,90 | R$ 79,90 |
 | `propolis-spray-bucal` | Spray Bucal de Própolis | Própolis | R$ 49,90 | R$ 59,90 |
+| `kit-comeco-saudavel` | Kit Começo Saudável | Kit | R$ 83,00 | - |
+| `kit-degustacao` | Kit Degustação | Kit | R$ 98,00 | - |
 
 ---
 
