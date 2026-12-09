@@ -1,0 +1,25 @@
+{
+  "id": "balde-mel-25kg-silvestre",
+  "name": "Balde de Mel 25Kg Silvestre",
+  "subtitle": "Mel puro em balde de 25kg",
+  "category": "Mel",
+  "strength": "100% puro",
+  "description": "Balde de mel silvestre 25kg (cerca de 18 litros), perfeito para indústrias, confeitarias, empórios e revendedores. Mel 100% puro e cru, sem aquecimento e sem mistura. Florada predominante silvestre e eucalipto.",
+  "benefits": [
+    "Ótimo custo-benefício para revenda e uso em grande volume",
+    "Fonte natural de energia",
+    "Fortalece o sistema imunológico",
+    "Auxilia no processo de digestão"
+  ],
+  "usage": "Consumir puro, com frutas, chás ou receitas. Ideal para revenda, fracionamento e uso em grande volume.",
+  "dosage": "1-2 colheres de sopa ao dia",
+  "presentation": "Balde plástico 25kg com tampa e lacre",
+  "shelfLife": "2 anos",
+  "storage": "Local seco, temperatura ambiente",
+  "image": "/products/balde-mel-5kg-silvestre.jpg",
+  "certifications": ["Puro", "Artesanal", "Origem rastreada"],
+  "ingredients": ["Mel de flores silvestres (100%)", "Eucalipto"],
+  "origin": "Itu, São Paulo, SP – Brasil",
+  "weight": 25,
+  "price": "R$ 750,00"
+}
