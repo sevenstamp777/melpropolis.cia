@@ -1,13 +1,14 @@
 import Layout from '../components/layout';
 import SEO from '../components/SEO';
 import SendPulseForm from '../components/SendPulseForm';
+import { whatsappLink } from '../components/whatsapp';
 
 export default function ContatoPage() {
   return (
     <Layout>
       <SEO
         title="Contato"
-        description="Tire dúvidas sobre nossos produtos de mel, própolis e geleia real. Atendimento pelo WhatsApp (18) 99612-8381, e-mail e formulário. Respondemos em até 24h."
+        description="Tire dúvidas sobre nossos produtos de mel, própolis e geleia real. Atendimento pelo WhatsApp (18) 99612-8381, e-mail e formulário. Retornamos assim que possível, em horário comercial."
         path="/contato"
       />
       <main className="min-h-screen bg-[var(--bg)]">
@@ -37,20 +38,20 @@ export default function ContatoPage() {
                   title: 'WhatsApp',
                   desc: 'Atendimento rápido e direto',
                   value: '(18) 99612-8381',
-                  action: 'https://wa.me/5518996128381',
+                  action: whatsappLink('Olá! Vim pela página de contato do site Mel, Própolis & Cia.'),
                 },
                 {
                   icon: '📧',
                   title: 'E-mail',
-                  desc: 'Respostas em até 24h',
-                  value: 'contato@melpropolis.com.br',
-                  action: 'mailto:contato@melpropolis.com.br',
+                  desc: 'Retornamos assim que possível',
+                  value: 'melpropolis.cia@gmail.com',
+                  action: 'mailto:melpropolis.cia@gmail.com',
                 },
                 {
                   icon: '📍',
                   title: 'Localização',
-                  desc: 'São Paulo, SP - Brasil',
-                  value: 'Atendemos todo o Brasil',
+                  desc: 'Birigui/SP',
+                  value: 'Entrega pelo parceiro, conforme disponibilidade e local',
                   action: '#',
                 },
               ].map((method, idx) => (
@@ -123,11 +124,11 @@ export default function ContatoPage() {
                 },
                 {
                   q: 'Os produtos são 100% naturais?',
-                  a: 'Sim, todos os nossos produtos são 100% naturais, sem aditivos químicos ou conservantes.',
+                  a: 'Trabalhamos com produtos apícolas de origem rastreada e inspecionada. Confira os ingredientes de cada produto na página dele.',
                 },
                 {
-                  q: 'Vocês entregam em todo o Brasil?',
-                  a: 'Sim, atendemos todo o território nacional com envios seguros e rastreados.',
+                  q: 'Como funciona a entrega?',
+                  a: 'A entrega é realizada pelo nosso parceiro (loja.mel.com.br). Disponibilidade, frete e prazo dependem do produto e do endereço e são confirmados na conversa antes da conclusão do pedido.',
                 },
               ].map((faq, idx) => (
                 <div

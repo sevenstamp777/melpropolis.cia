@@ -90,7 +90,7 @@ async function processManual(script) {
   }
 }
 
-export default function SendPulseForm({ variant = 'captura' }) {
+export default function SendPulseForm({ variant = 'contato' }) {
   const hostRef = useRef(null);
   const showMessage = variant === 'contato';
   const submitLabel = variant === 'contato' ? 'Enviar' : 'Inscrever-se';
@@ -169,7 +169,7 @@ export default function SendPulseForm({ variant = 'captura' }) {
       // O loader registra o processamento no evento load. Duas possibilidades:
       // 1) load ainda não disparou (página em hidratação): o loader VAI
       //    processar o formulário — só agimos se após o load ele não aparecer.
-      // 2) load já disparou (form montado após o load, ex.: /quiz): o script
+      // 2) load já disparou (form montado após o load, ex.: troca de página): o script
       //    do loader não será processado — fazemos fallback manual.
       const onLoadFired = () => {
         window.removeEventListener('load', onLoadFired);

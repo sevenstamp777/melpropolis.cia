@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { whatsappLink } from './whatsapp';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -21,7 +22,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-4 mt-6">
               <a
-                href="https://wa.me/5518996128381"
+                href={whatsappLink('Olá! Vim pelo site Mel, Própolis & Cia e quero atendimento.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[var(--muted)] hover:text-[var(--amber)] transition-colors"
@@ -42,6 +43,8 @@ export default function Footer() {
               <li><Link href="/sobre" className="text-[var(--muted)] hover:text-[var(--fg)] text-sm transition-colors">Sobre</Link></li>
               <li><Link href="/contato" className="text-[var(--muted)] hover:text-[var(--fg)] text-sm transition-colors">Contato</Link></li>
               <li><Link href="/privacidade" className="text-[var(--muted)] hover:text-[var(--fg)] text-sm transition-colors">Política de Privacidade</Link></li>
+              <li><Link href="/troca-e-devolucao" className="text-[var(--muted)] hover:text-[var(--fg)] text-sm transition-colors">Troca e Devolução</Link></li>
+              <li><Link href="/termos" className="text-[var(--muted)] hover:text-[var(--fg)] text-sm transition-colors">Termos de Compra</Link></li>
             </ul>
           </div>
 
@@ -49,10 +52,11 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-[var(--fg)] mb-4 text-sm">Contato</h4>
             <ul className="space-y-2 text-sm text-[var(--muted)]">
-              <li>{process.env.NEXT_PUBLIC_EMAIL || 'contato@melpropolis.com.br'}</li>
+              <li>melpropolis.cia@gmail.com</li>
+              <li>Birigui/SP</li>
               <li>
                 <a
-                  href="https://wa.me/5518996128381"
+                  href={whatsappLink('Olá! Vim pelo site Mel, Própolis & Cia e quero atendimento.')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[var(--amber)] transition-colors"

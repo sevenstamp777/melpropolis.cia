@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function ProductCard({ product }) {
   return (
@@ -7,7 +8,7 @@ export default function ProductCard({ product }) {
         {/* Image */}
         <div className="h-40 bg-gradient-to-br from-[var(--accent)]/5 via-[var(--accent-light)]/10 to-[var(--honey)]/5 border-b border-[var(--border)] flex items-center justify-center overflow-hidden">
           {product.image ? (
-            <img src={product.image} alt={product.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <Image src={product.image} alt={product.name} width={640} height={320} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
           ) : (
             <span className="text-5xl">{product.category === 'Própolis' ? '🛡️' : '🍯'}</span>
           )}
