@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { useState } from 'react';
+import { whatsappLink } from './whatsapp';
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -38,7 +39,7 @@ export default function Header() {
           {/* CTA */}
           <div className="flex items-center gap-3">
             <a
-              href="https://wa.me/5518996128381"
+              href={whatsappLink('Olá! Vim pelo site Mel, Própolis & Cia e quero atendimento.')}
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:flex items-center gap-2 px-4 py-2 bg-[var(--honey)] hover:bg-[var(--amber)] text-[var(--bg)] text-sm font-medium rounded-lg transition-all hover:shadow-lg hover:shadow-[var(--honey)]/20"
@@ -87,7 +88,7 @@ export default function Header() {
             Contato
           </Link>
           <a
-            href="https://wa.me/5518996128381"
+            href={whatsappLink('Olá! Vim pelo site Mel, Própolis & Cia e quero atendimento.')}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-1 flex items-center justify-center gap-2 px-4 py-2 bg-[var(--honey)] hover:bg-[var(--amber)] text-[var(--bg)] text-sm font-medium rounded-lg transition-all"

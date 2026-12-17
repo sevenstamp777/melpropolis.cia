@@ -3,6 +3,8 @@ import path from 'path';
 import Layout from '../components/layout';
 import SEO from '../components/SEO';
 import ProductCard from '../components/ProductCard';
+import Image from 'next/image';
+import { whatsappLink } from '../components/whatsapp';
 
 export async function getStaticProps() {
   const productsDirectory = path.join(process.cwd(), 'content/products');
@@ -25,7 +27,7 @@ export default function Home({ products }) {
     <Layout>
       <SEO
         title="Mel Puro, Própolis e Produtos Naturais Selecionados"
-        description="Mel de abelha puro, própolis, geleia real e produtos naturais com origem rastreada e inspecionada. Qualidade premium, 100% natural e rastreável. Compra pelo WhatsApp com entrega em todo o Brasil."
+        description="Mel de abelha puro, própolis, geleia real e produtos naturais com origem rastreada e inspecionada. Qualidade premium, 100% natural e rastreável. Atendimento pelo WhatsApp; entrega realizada pelo parceiro, conforme disponibilidade e local."
         path="/"
       />
       {/* Hero Section */}
@@ -34,7 +36,7 @@ export default function Home({ products }) {
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 py-20 md:py-32">
           <div className="text-center max-w-3xl mx-auto">
             <div className="flex justify-center mb-8">
-              <img src="/logo.png" alt="Mel, Própolis & Cia" className="w-40 h-40 md:w-52 md:h-52 drop-shadow-lg rounded-full" />
+              <Image src="/logo.png" alt="Mel, Própolis & Cia" width={416} height={416} sizes="(max-width: 768px) 160px, 208px" priority className="w-40 h-40 md:w-52 md:h-52 drop-shadow-lg rounded-full" />
             </div>
             <span className="inline-block px-3 py-1 rounded-full bg-[var(--accent)]/10 text-[var(--amber)] text-xs font-medium border border-[var(--amber)]/20 mb-6">
               🐝 100% Natural · Origem Rastreada
@@ -46,7 +48,7 @@ export default function Home({ products }) {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-[var(--muted)] max-w-2xl mx-auto mb-10 leading-relaxed">
-              Própolis, mel e produtos apícolas selecionados para quem valoriza saúde, 
+              Própolis, mel e produtos apícolas selecionados para quem valoriza sabor, 
               qualidade e procedência rastreável.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -57,7 +59,7 @@ export default function Home({ products }) {
                 Ver Produtos
               </a>
               <a
-                href="https://wa.me/5518996128381"
+                href={whatsappLink('Olá! Vim pela página inicial do site Mel, Própolis & Cia e quero ajuda para escolher um produto.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-[var(--card)] hover:bg-[var(--border)] text-[var(--fg)] font-semibold rounded-lg transition-all border border-[var(--border)]"
@@ -76,7 +78,7 @@ export default function Home({ products }) {
             {[
               { icon: '🌿', label: '100% Natural' },
               { icon: '🛡️', label: 'Qualidade Premium' },
-              { icon: '🚚', label: 'Entrega Garantida' },
+              { icon: '🚚', label: 'Entrega pelo parceiro' },
               { icon: '📦', label: 'Rastreabilidade' },
             ].map((item, idx) => (
               <div key={idx} className="flex flex-col items-center gap-2">
@@ -148,7 +150,7 @@ export default function Home({ products }) {
               Nossos Produtos
             </h2>
             <p className="text-[var(--muted)]">
-              Cada produto é selecionado e inspecionado para preservar as propriedades naturais de cada florada.
+              Cada produto é selecionado com origem rastreada. A entrega é realizada pelo parceiro, conforme disponibilidade e local; frete e prazo são confirmados na conversa antes do pedido.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -170,7 +172,7 @@ export default function Home({ products }) {
             para sua rotina e necessidades.
           </p>
           <a
-            href="https://wa.me/5518996128381"
+            href={whatsappLink('Olá! Vim pela página inicial do site Mel, Própolis & Cia e quero ajuda para escolher um produto.')}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 bg-[var(--honey)] hover:bg-[var(--amber)] text-[var(--bg)] font-semibold rounded-lg transition-all hover:shadow-lg hover:shadow-[var(--honey)]/30"

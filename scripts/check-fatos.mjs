@@ -33,6 +33,16 @@ export const RULES = [
     message: 'Afirmação de produção/colheita própria. Use "origem rastreada e inspecionada".',
   },
   {
+    id: 'alegacao-saude',
+    patterns: ['fortalece o sistema imunológico', 'fortalecimento imunológico', 'anti-inflamatóri', 'antibiótico', 'combate à catarata', 'qualidade medicinal'],
+    message: 'Alegação terapêutica de alimento. Use linguagem neutra e informativa.',
+  },
+  {
+    id: 'promessa-sem-lastro',
+    patterns: ['15% de desconto', 'e-book de brinde', 'Entrega Garantida', 'Respondemos em até 24h'],
+    message: 'Promessa não confirmada (desconto, brinde, entrega ou prazo de resposta). Retire ou ressalve com base no parceiro.',
+  },
+  {
     id: 'claim-sem-fonte',
     patterns: ['pequenos produtores', 'certificado de qualidade', 'selo de qualidade', 'selo verde', 'orgânico'],
     message: 'Claim de terceiro sem fonte nomeada. Remova ou nomeie quem certifica/produz.',

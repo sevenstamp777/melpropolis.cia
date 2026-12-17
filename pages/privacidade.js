@@ -1,6 +1,7 @@
 import Layout from '../components/layout';
 import SEO from '../components/SEO';
 import Link from 'next/link';
+import { whatsappLink } from '../components/whatsapp';
 
 const sections = [
   {
@@ -16,8 +17,8 @@ const sections = [
           Mel, Própolis &amp; Cia
           <br />
           E-mail:{' '}
-          <a href="mailto:contato@melpropolis.com.br" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
-            contato@melpropolis.com.br
+          <a href="mailto:melpropolis.cia@gmail.com" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
+            melpropolis.cia@gmail.com
           </a>
         </div>
       </>
@@ -28,15 +29,13 @@ const sections = [
     body: (
       <>
         <p className="text-[var(--muted)] text-[15px] leading-7">
-          Ao interagir com o site — por exemplo, ao preencher o quiz de recomendação,
-          enviar uma mensagem pela página de contato ou solicitar um orçamento — podemos
+          Ao interagir com o site — por exemplo, ao enviar uma mensagem pela página de contato ou solicitar um orçamento — podemos
           coletar os seguintes dados pessoais:
         </p>
         <ul className="mt-4 list-disc list-inside text-[var(--muted)] text-[15px] leading-7 space-y-1">
           <li>
             <strong className="text-[var(--fg)]">Dados informados por você</strong>: nome,
-            endereço de e-mail e número de WhatsApp, quando fornecidos em formulários de
-            captura, quiz ou contato;
+            endereço de e-mail e número de WhatsApp, quando fornecidos em formulários de contato;
           </li>
           <li>
             <strong className="text-[var(--fg)]">Dados de navegação</strong>: endereço IP,
@@ -56,7 +55,6 @@ const sections = [
         </p>
         <ul className="mt-4 list-disc list-inside text-[var(--muted)] text-[15px] leading-7 space-y-1">
           <li>Responder às suas solicitações de contato e orçamento;</li>
-          <li>Enviar a recomendação personalizada de produto resultante do quiz;</li>
           <li>Enviar comunicações relacionadas aos nossos produtos, mediante seu consentimento;</li>
           <li>Melhorar a experiência e o conteúdo do site.</li>
         </ul>
@@ -81,7 +79,7 @@ const sections = [
         <ul className="mt-4 list-disc list-inside text-[var(--muted)] text-[15px] leading-7 space-y-1">
           <li>
             <strong className="text-[var(--fg)]">Google (Forms e Fonts)</strong> — o formulário
-            de captura e contato é processado pelo Google Forms; as fontes do site são servidas
+            de contato pode ser processado pelo Google Forms; as fontes do site são servidas
             pelo Google Fonts.
           </li>
           <li>
@@ -135,8 +133,8 @@ const sections = [
         </ul>
         <p className="mt-4 text-[var(--muted)] text-[15px] leading-7">
           Para exercer qualquer um desses direitos, basta entrar em contato pelo e-mail{' '}
-          <a href="mailto:contato@melpropolis.com.br" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
-            contato@melpropolis.com.br
+          <a href="mailto:melpropolis.cia@gmail.com" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
+            melpropolis.cia@gmail.com
           </a>
           . Atenderemos sua solicitação no prazo legal.
         </p>
@@ -181,11 +179,11 @@ const sections = [
       <p className="text-[var(--muted)] text-[15px] leading-7">
         Se você tiver dúvidas sobre esta Política de Privacidade ou sobre o tratamento dos seus dados
         pessoais, entre em contato pelo e-mail{' '}
-        <a href="mailto:contato@melpropolis.com.br" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
-          contato@melpropolis.com.br
+        <a href="mailto:melpropolis.cia@gmail.com" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
+          melpropolis.cia@gmail.com
         </a>{' '}
         ou pelo WhatsApp{' '}
-        <a href="https://wa.me/5518996128381" target="_blank" rel="noopener noreferrer" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
+        <a href={whatsappLink('Olá! Vim pela página de privacidade do site Mel, Própolis & Cia.')} target="_blank" rel="noopener noreferrer" className="text-[var(--accent-light)] hover:text-[var(--accent)] transition-colors">
           (18) 99612-8381
         </a>
         .
