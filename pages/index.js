@@ -123,7 +123,7 @@ export default function Home({ products }) {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://loja.mel.com.br"
+              href="https://loja.mel.com.br/loja/?affid=7OSNDZS10U"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 bg-[var(--honey)] hover:bg-[var(--amber)] text-[var(--bg)] font-semibold rounded-lg transition-all hover:shadow-lg hover:shadow-[var(--honey)]/30 text-center"
@@ -131,7 +131,7 @@ export default function Home({ products }) {
               Comprar na Loja do Mel
             </a>
             <a
-              href="https://mel.com.br"
+              href="https://loja.mel.com.br/loja/?affid=7OSNDZS10U"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 bg-[var(--card)] hover:bg-[var(--border)] text-[var(--fg)] font-semibold rounded-lg transition-all border border-[var(--border)] text-center"
